@@ -1,0 +1,13 @@
+.resultadosContainer {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  margin: 0px;
+  padding: 0px;
+  margin-top: 20px;
+}
+
+.resultadoText {
+  padding: 0px;
+  margin: 0px;
+}

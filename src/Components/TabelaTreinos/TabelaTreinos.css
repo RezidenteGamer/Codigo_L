@@ -1,0 +1,32 @@
+.tableContainer {
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-color: rgb(240,240,240);
+  border-width: 3px;
+  border: solid;
+  margin-top: 12px;
+  border-radius: 15px;
+}
+
+.cancelar {
+  color: white;
+  background-color: tomato;
+  border: none;
+  border-radius: 15px;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+tr {
+  width: 100%;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  border: red solid 3px;
+}
